@@ -7,7 +7,7 @@ from telebot import types
 # ==========================================
 # CONFIGURATION & PERMISSIONS
 # ==========================================
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
+BOT_TOKEN = os.environ.get("9070017758:AAF9ZgifyY3Zt8cX9JI9uA8XE-oOH-MR_ek", "")
 PRIMARY_SUPER_ADMIN_ID = 8472943262
 
 BASE_DIR = Path(__file__).resolve().parent
